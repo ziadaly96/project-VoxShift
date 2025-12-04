@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+{% block main %}
+<h2 style ="color:white">You are all set !</h2>
+
+<a href="{{ url_for('static', filename='output/'+ filename) }}" 
+download="{{ filename }}" class="btn btn-primary">Download Video</a>
+{% endblock %}

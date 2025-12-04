@@ -1,0 +1,6 @@
+Flask
+ffmpeg-python
+openai-whisper
+gTTS
+deep-translator
+

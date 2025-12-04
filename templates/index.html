@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block main %}
+    <form action="/analyze" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label class="form-label">Select Language</label>
+            <select class="form-select" name="language" aria-label="Default select example" required>
+                <option selected disabled>Select Language</option>
+                {% for language in languages %}
+                    <option value="{{ language }}">{{ language }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Select File</label>
+            <input type="file" class="form-control" name="file" value="file" accept=".mp4" required>
+        </div>
+        <button type="submit" class="btn btn-primary">UPLOAD</button>
+    </form>
+{% endblock %}
